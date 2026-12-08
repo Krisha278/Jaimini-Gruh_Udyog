@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7ead8"/><stop offset="1" stop-color="#d9b995"/></linearGradient></defs>
+<rect width="640" height="420" fill="url(#g)"/>
+<circle cx="320" cy="190" r="112" fill="#fff8ef" opacity=".95"/>
+<path d="M235 210 Q320 125 405 210 Q395 285 320 290 Q245 285 235 210Z" fill="#9a623f" opacity=".88"/>
+<path d="M260 205 Q320 165 380 205" fill="none" stroke="#f4d39d" stroke-width="12" stroke-linecap="round"/>
+<text x="320" y="355" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#432b1e">Methi Puri</text>
+<text x="320" y="388" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" fill="#76533e">Replace with product photo</text>
+</svg>
