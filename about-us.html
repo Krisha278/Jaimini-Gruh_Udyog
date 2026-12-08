@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jaimini Gruh Udyog homemade snacks and fruit pulp.">
+  <title>About Us | Jaimini Gruh Udyog</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-page="about">
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">JG</span><span><strong>Jaimini Gruh Udyog</strong><small>Homemade with care</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav class="main-nav" id="mainNav">
+    <a href="index.html">Home</a><a href="about-us.html">About Us</a><a href="products.html">Products</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="header-actions"><button class="theme-toggle" id="themeToggle" type="button">☾ <span>Dark</span></button><button class="cart-open" id="cartOpen" type="button">🛒 <span>Cart</span> <b id="cartCount">0</b></button></div>
+</header>
+<main><section class="page-intro"><p class="eyebrow">OUR STORY</p><h1>Made with care</h1><p>A homemade collection created to bring familiar flavours to your table.</p></section><section class="section prose"><h2>Welcome to Jaimini Gruh Udyog</h2><p>Mrs. Jaimini Shah is the founder of Jaimini Gruh Udyog and the story behind this start up is a very interesting. She got married to Mr.Piyush Shah on a very important condition- she would not be allowed to work after her marriage anymore. She was quite content with her life until she started going through menopause and started having health issues. To prevent her from falling into depression, the doctor advised her to do something she loved, so she started her company after doing a CED course for entrepreneurs run by the government and she has not stopped doing what makes her happy since then!</p><p>Our product catalogue is being updated with pack sizes, prices and availability. Please contact us if you need help choosing an item.</p><a class="button button-primary" href="products.html">Browse products</a></section></main>
+<footer class="site-footer"><div><strong>Jaimini Gruh Udyog</strong><p>Homemade favourites, made with care.</p></div><div><a href="products.html">Shop products</a><a href="reviews.html">Customer reviews</a><a href="contact.html">Contact</a></div><small>© <span id="year"></span> Jaimini Gruh Udyog</small></footer>
+<div class="cart-backdrop" id="cartBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="drawer-head"><h2>Your cart</h2><button id="cartClose" aria-label="Close cart">×</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-total"><span>Estimated total</span><strong id="cartTotal">Price to be confirmed</strong></div>
+  <form id="checkoutForm" class="checkout-form">
+    <h3>Order details</h3><label>Your name<input name="customerName" required maxlength="100"></label>
+    <label>Contact number<input name="phone" type="tel" required maxlength="20"></label>
+    <label>Fulfilment<select name="fulfilment"><option value="Pickup">Pickup</option><option value="Delivery">Delivery</option></select></label>
+    <label id="addressLabel" hidden>Delivery address<textarea name="address" rows="2"></textarea></label>
+    <label>Note (optional)<textarea name="note" rows="2"></textarea></label>
+    <button class="button button-primary full-width" type="submit">Send order on WhatsApp</button>
+    <p class="fine-print">Your order request will also be saved to the connected WordPress site when configured. Final availability and prices are confirmed by the owner.</p>
+  </form>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script><script src="js/products.js"></script><script src="js/main.js"></script>
+</body></html>
